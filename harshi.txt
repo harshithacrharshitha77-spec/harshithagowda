@@ -1,0 +1,6 @@
+git branch feature-branch
+  git switch feature-branch
+  echo feature work>feature.txt
+  git add feature 
+adition of 2 numbers 
+substraction of 2 numbers 
